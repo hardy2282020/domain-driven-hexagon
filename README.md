@@ -1302,3 +1302,4 @@ Branch1 3 change
 brach 1 new chang 1
 brach 1 new chang 2
 brach 1 new chang 3
+Clone change1
