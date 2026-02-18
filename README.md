@@ -1304,3 +1304,4 @@ brach 1 new chang 2
 brach 1 new chang 3
 Clone change1
 Clone change2
+Clone change3
